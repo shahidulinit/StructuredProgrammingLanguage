@@ -1,0 +1,14 @@
+//Creation date: 18.12.2026 04:16 PM
+#include <stdio.h>
+int main() {
+    int n;
+    printf("Enter the number of rows: ");
+    scanf("%d", &n); 
+    for(int r=1; r<=n; r++) {
+        for(int c=1; c<=r; c++) {
+            printf("*");
+        }
+        printf("\n");
+    }
+    return 0;
+}
